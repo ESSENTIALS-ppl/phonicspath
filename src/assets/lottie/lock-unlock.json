@@ -1,0 +1,15 @@
+{
+  "v": "5.7.0",
+  "fr": 30,
+  "ip": 0,
+  "op": 90,
+  "w": 200,
+  "h": 200,
+  "nm": "lock-unlock-placeholder",
+  "ddd": 0,
+  "assets": [],
+  "layers": [],
+  "meta": {
+    "description": "PLACEHOLDER: Replace with a lock-to-key-to-door unlock animation. Golden key turns in lock, lock opens, door swings open with light rays coming through. Duration: 3 seconds, play once."
+  }
+}

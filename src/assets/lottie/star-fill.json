@@ -1,0 +1,15 @@
+{
+  "v": "5.7.0",
+  "fr": 30,
+  "ip": 0,
+  "op": 30,
+  "w": 48,
+  "h": 48,
+  "nm": "star-fill-placeholder",
+  "ddd": 0,
+  "assets": [],
+  "layers": [],
+  "meta": {
+    "description": "PLACEHOLDER: Replace with a star fill-up animation. Star outline fills from bottom to top with gold color, then sparkles and slight scale bounce. Duration: 1 second, play once."
+  }
+}

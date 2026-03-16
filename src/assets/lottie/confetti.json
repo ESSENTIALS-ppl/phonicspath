@@ -1,0 +1,15 @@
+{
+  "v": "5.7.0",
+  "fr": 30,
+  "ip": 0,
+  "op": 60,
+  "w": 200,
+  "h": 200,
+  "nm": "confetti-placeholder",
+  "ddd": 0,
+  "assets": [],
+  "layers": [],
+  "meta": {
+    "description": "PLACEHOLDER: Replace with a confetti burst Lottie animation. Recommended: colorful particles falling from top with spin and fade. Duration: 2 seconds. Colors: use #FF6B6B, #4A9BD9, #4CAF50, #FF9800, #9C6ADE, #FFD700."
+  }
+}

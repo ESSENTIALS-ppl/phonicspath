@@ -1,0 +1,15 @@
+{
+  "v": "5.7.0",
+  "fr": 30,
+  "ip": 0,
+  "op": 90,
+  "w": 120,
+  "h": 120,
+  "nm": "bear-idle-placeholder",
+  "ddd": 0,
+  "assets": [],
+  "layers": [],
+  "meta": {
+    "description": "PLACEHOLDER: Replace with a gentle breathing/bobbing bear animation. The bear should have warm brown fur, big round eyes, and a friendly expression. Subtle idle movement: slight up/down bob + chest expand/contract. Duration: 3 seconds, loop."
+  }
+}
